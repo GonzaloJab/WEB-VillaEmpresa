@@ -1,0 +1,139 @@
+{
+  "origen": "https://villaempresa.com",
+  "cabecera": {
+    "logo": "https://villaempresa.com/wp-content/uploads/2020/01/villaempresa-logo.jpg",
+    "menu": [
+      {
+        "texto": "Inicio",
+        "href": "https://villaempresa.com/"
+      },
+      {
+        "texto": "Quiénes somos",
+        "href": "https://villaempresa.com/quienes-somos/"
+      },
+      {
+        "texto": "Servicios",
+        "href": "https://villaempresa.com/servicios/"
+      },
+      {
+        "texto": "Correduría de Seguros",
+        "href": "https://villaempresa.com/servicios/correduria-de-seguros/"
+      },
+      {
+        "texto": "Gestoría y Asesoría",
+        "href": "https://villaempresa.com/servicios/gestoria-y-asesoria/"
+      },
+      {
+        "texto": "Bufete de Abogados",
+        "href": "https://villaempresa.com/servicios/bufete-de-abogados/"
+      },
+      {
+        "texto": "Contacto",
+        "href": "https://villaempresa.com/contacto/"
+      }
+    ],
+    "markdown": "![Villaempresa](https://villaempresa.com/wp-content/uploads/2020/01/villaempresa-logo.jpg)\n\n- [Inicio](https://villaempresa.com/)\n\n- [Quiénes somos](https://villaempresa.com/quienes-somos/)\n\n- [Servicios](https://villaempresa.com/servicios/)  \n[Correduría de Seguros](https://villaempresa.com/servicios/correduria-de-seguros/)  \n[Gestoría y Asesoría](https://villaempresa.com/servicios/gestoria-y-asesoria/)  \n[Bufete de Abogados](https://villaempresa.com/servicios/bufete-de-abogados/)\n\n- [Contacto](https://villaempresa.com/contacto/)\n\n- [Inicio](https://villaempresa.com/)\n\n- [Quiénes somos](https://villaempresa.com/quienes-somos/)\n\n- [Servicios](https://villaempresa.com/servicios/)  \n[Correduría de Seguros](https://villaempresa.com/servicios/correduria-de-seguros/)  \n[Gestoría y Asesoría](https://villaempresa.com/servicios/gestoria-y-asesoria/)  \n[Bufete de Abogados](https://villaempresa.com/servicios/bufete-de-abogados/)\n\n- [Contacto](https://villaempresa.com/contacto/)\n\n![Villaempresa](https://villaempresa.com/wp-content/uploads/2020/01/villaempresa-logo.jpg)\n\n- [Inicio](https://villaempresa.com/)\n\n- [Quiénes somos](https://villaempresa.com/quienes-somos/)\n\n- [Servicios](https://villaempresa.com/servicios/)  \n[Correduría de Seguros](https://villaempresa.com/servicios/correduria-de-seguros/)  \n[Gestoría y Asesoría](https://villaempresa.com/servicios/gestoria-y-asesoria/)  \n[Bufete de Abogados](https://villaempresa.com/servicios/bufete-de-abogados/)\n\n- [Contacto](https://villaempresa.com/contacto/)\n\n- [Inicio](https://villaempresa.com/)\n\n- [Quiénes somos](https://villaempresa.com/quienes-somos/)\n\n- [Servicios](https://villaempresa.com/servicios/)  \n[Correduría de Seguros](https://villaempresa.com/servicios/correduria-de-seguros/)  \n[Gestoría y Asesoría](https://villaempresa.com/servicios/gestoria-y-asesoria/)  \n[Bufete de Abogados](https://villaempresa.com/servicios/bufete-de-abogados/)\n\n- [Contacto](https://villaempresa.com/contacto/)\n\n![Villaempresa](https://villaempresa.com/wp-content/uploads/2020/01/villaempresa-logo.jpg)\n\n- [Inicio](https://villaempresa.com/)\n\n- [Quiénes somos](https://villaempresa.com/quienes-somos/)\n\n- [Servicios](https://villaempresa.com/servicios/)  \n[Correduría de Seguros](https://villaempresa.com/servicios/correduria-de-seguros/)  \n[Gestoría y Asesoría](https://villaempresa.com/servicios/gestoria-y-asesoria/)  \n[Bufete de Abogados](https://villaempresa.com/servicios/bufete-de-abogados/)\n\n- [Contacto](https://villaempresa.com/contacto/)\n\n- [Inicio](https://villaempresa.com/)\n\n- [Quiénes somos](https://villaempresa.com/quienes-somos/)\n\n- [Servicios](https://villaempresa.com/servicios/)  \n[Correduría de Seguros](https://villaempresa.com/servicios/correduria-de-seguros/)  \n[Gestoría y Asesoría](https://villaempresa.com/servicios/gestoria-y-asesoria/)  \n[Bufete de Abogados](https://villaempresa.com/servicios/bufete-de-abogados/)\n\n- [Contacto](https://villaempresa.com/contacto/)"
+  },
+  "pie": {
+    "markdown": "## DATOS DE CONTACTO\n\nPlaza Juan de Austria Nº 7, entreplanta  \nValladolid, 47006  \nTlf. [983 219 383](tel:+34983219383)  \nFax. 983219379  \nEmail. [info@villaempresa.com](mailto:info@villaempresa.com)\n\n![Villaempresa](https://villaempresa.com/wp-content/uploads/2020/01/villaempresa-logo.jpg)\n\nCopyright © 2020 Villa Empresa.\n\n[Política de Privacidad](https://villaempresa.com/privacidad/) | [Política de Cookies](https://villaempresa.com/cookies/)\n\n[Creado por](https://premiumservicios.com/)\n\n![](https://www.premiumservicios.es/wp-content/uploads/2014/09/logo_default_ligth.png)"
+  },
+  "paginas": [
+    {
+      "slug": "cookies",
+      "url": "https://villaempresa.com/cookies/",
+      "titulo": "Política de cookies – Villaempresa",
+      "descripcion": "",
+      "h1": "",
+      "caracteres": 6819
+    },
+    {
+      "slug": "privacidad",
+      "url": "https://villaempresa.com/privacidad/",
+      "titulo": "Política de privacidad web y correos electrónicos – Villaempresa",
+      "descripcion": "",
+      "h1": "",
+      "caracteres": 6604
+    },
+    {
+      "slug": "aviso-legal",
+      "url": "https://villaempresa.com/aviso-legal/",
+      "titulo": "Aviso legal – Villaempresa",
+      "descripcion": "",
+      "h1": "",
+      "caracteres": 10536
+    },
+    {
+      "slug": "bufete-de-abogados",
+      "url": "https://villaempresa.com/servicios/bufete-de-abogados/",
+      "titulo": "Bufete de Abogados – Villaempresa",
+      "descripcion": "",
+      "h1": "Bufete de Abogados",
+      "caracteres": 1905
+    },
+    {
+      "slug": "gestoria-y-asesoria",
+      "url": "https://villaempresa.com/servicios/gestoria-y-asesoria/",
+      "titulo": "Gestoría y Asesoría – Villaempresa",
+      "descripcion": "",
+      "h1": "GESTORÍA Y ASESORÍA",
+      "caracteres": 1079
+    },
+    {
+      "slug": "correduria-de-seguros",
+      "url": "https://villaempresa.com/servicios/correduria-de-seguros/",
+      "titulo": "Correduría de Seguros – Villaempresa",
+      "descripcion": "",
+      "h1": "CORREDURÍA DE SEGUROS",
+      "caracteres": 5072
+    },
+    {
+      "slug": "contacto",
+      "url": "https://villaempresa.com/contacto/",
+      "titulo": "Contacto – Villaempresa",
+      "descripcion": "",
+      "h1": "Contacto",
+      "caracteres": 1073
+    },
+    {
+      "slug": "servicios",
+      "url": "https://villaempresa.com/servicios/",
+      "titulo": "Servicios – Villaempresa",
+      "descripcion": "",
+      "h1": "SERVICIOS",
+      "caracteres": 201
+    },
+    {
+      "slug": "quienes-somos",
+      "url": "https://villaempresa.com/quienes-somos/",
+      "titulo": "Quiénes somos – Villaempresa",
+      "descripcion": "",
+      "h1": "QUIÉNES SOMOS",
+      "caracteres": 578
+    },
+    {
+      "slug": "inicio",
+      "url": "https://villaempresa.com/",
+      "titulo": "Villaempresa – Grupo de empresas dedicadas a su negocio",
+      "descripcion": "",
+      "h1": "Villaempresa",
+      "caracteres": 1451
+    }
+  ],
+  "imagenes": [
+    {
+      "url": "https://villaempresa.com/wp-content/uploads/2020/01/villaempresa-logo.jpg",
+      "archivo": "imagenes/villaempresa-logo.jpg",
+      "bytes": 192184
+    },
+    {
+      "url": "https://www.premiumservicios.es/wp-content/uploads/2014/09/logo_default_ligth.png",
+      "archivo": "imagenes/logo_default_ligth.png",
+      "bytes": 9028
+    },
+    {
+      "url": "https://villaempresa.com/wp-content/uploads/2020/01/bienvenida-1024x474.jpg",
+      "archivo": "imagenes/bienvenida-1024x474.jpg",
+      "bytes": 26865
+    }
+  ]
+}
